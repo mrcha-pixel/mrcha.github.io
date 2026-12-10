@@ -22,7 +22,7 @@ html.locked #gate{display:grid;place-items:center;min-height:100vh;padding:24px;
 #gate .err{color:var(--acc);font-size:14px;min-height:1.5em;margin-top:10px}
 </style>
 <script>
-(function(){var ok=false;try{ok=localStorage.getItem('famlog-ok')==='__HASH__'}catch(e){}
+(function(){var ok=false;try{ok=localStorage.getItem('famlog-ok')==='2bda03be631b0482f71b8edf54340b1e3d817c5db43f11bacd9ec7294a13292a'}catch(e){}
 if(!ok)document.documentElement.classList.add('locked')})();
 </script>
 <title>우리 가족 라이프로그</title>
@@ -51,7 +51,7 @@ a{color:inherit}
 <img class="gl" src="icon-192.png" alt="">
 <h1>우리 가족 라이프로그</h1>
 <p>가족 암호를 입력해 주세요</p>
-<input id="gatePw" type="password" inputmode="text" autocomplete="current-password" aria-label="가족 암호" required>
+<input id="gatePw" type="password" inputmode="numeric" autocomplete="current-password" aria-label="가족 암호" required>
 <button type="submit">들어가기</button>
 <div class="err" id="gateErr" role="alert"></div>
 </form></div>
@@ -60,7 +60,7 @@ document.getElementById('gateForm').addEventListener('submit',async function(e){
 var v=document.getElementById('gatePw').value.trim();
 var buf=await crypto.subtle.digest('SHA-256',new TextEncoder().encode('famlog:'+v));
 var h=Array.from(new Uint8Array(buf)).map(function(b){return b.toString(16).padStart(2,'0')}).join('');
-if(h==='__HASH__'){try{localStorage.setItem('famlog-ok',h)}catch(_){}document.documentElement.classList.remove('locked');scrollTo(0,0)}
+if(h==='2bda03be631b0482f71b8edf54340b1e3d817c5db43f11bacd9ec7294a13292a'){try{localStorage.setItem('famlog-ok',h)}catch(_){}document.documentElement.classList.remove('locked');scrollTo(0,0)}
 else{document.getElementById('gateErr').textContent='암호가 맞지 않아요. 다시 입력해 주세요.'}});
 </script>
 
