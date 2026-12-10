@@ -1,0 +1,98 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800" width="800" height="800">
+<defs><clipPath id="panel"><rect x="20" y="20" width="760" height="760" rx="26"/></clipPath></defs>
+<rect width="800" height="800" fill="#ffffff"/>
+<g clip-path="url(#panel)">
+<rect x="20" y="20" width="760" height="760" fill="#F7E7D3"/>
+<rect x="0" y="0" width="800" height="800" fill="#F7E7D3"/>
+<rect x="0" y="430" width="800" height="370" fill="#E9CDAE"/>
+<line x1="40" y1="430" x2="40" y2="800" stroke="#D9B992" stroke-width="3"/>
+<line x1="130" y1="430" x2="130" y2="800" stroke="#D9B992" stroke-width="3"/>
+<line x1="220" y1="430" x2="220" y2="800" stroke="#D9B992" stroke-width="3"/>
+<line x1="310" y1="430" x2="310" y2="800" stroke="#D9B992" stroke-width="3"/>
+<line x1="400" y1="430" x2="400" y2="800" stroke="#D9B992" stroke-width="3"/>
+<line x1="490" y1="430" x2="490" y2="800" stroke="#D9B992" stroke-width="3"/>
+<line x1="580" y1="430" x2="580" y2="800" stroke="#D9B992" stroke-width="3"/>
+<line x1="670" y1="430" x2="670" y2="800" stroke="#D9B992" stroke-width="3"/>
+<line x1="760" y1="430" x2="760" y2="800" stroke="#D9B992" stroke-width="3"/>
+<line x1="230" y1="0" x2="230" y2="150" stroke="#2b2228" stroke-width="3"/>
+<path d="M184 190 Q230 120 276 190 Z" fill="#F2B544" stroke="#2b2228" stroke-width="4"/>
+<ellipse cx="230" cy="205" rx="70" ry="22" fill="#FFE9A8" opacity="0.55"/>
+<line x1="570" y1="0" x2="570" y2="150" stroke="#2b2228" stroke-width="3"/>
+<path d="M524 190 Q570 120 616 190 Z" fill="#F2B544" stroke="#2b2228" stroke-width="4"/>
+<ellipse cx="570" cy="205" rx="70" ry="22" fill="#FFE9A8" opacity="0.55"/>
+<rect x="560" y="250" width="170" height="70" rx="10" fill="#3F5D4A" stroke="#2b2228" stroke-width="4"/>
+<text x="645" y="297" text-anchor="middle" font-family="'Gowun Dodum','Noto Sans KR','Noto Sans CJK KR','Apple SD Gothic Neo','Malgun Gothic',sans-serif" font-size="34" fill="#FFF3D6">오이지</text>
+<path d="M134.89999999999998 581.2 L134.89999999999998 503.7 Q134.89999999999998 472.7 165.89999999999998 472.7 L234.10000000000002 472.7 Q265.1 472.7 265.1 503.7 L265.1 581.2 Z" fill="#33415C" stroke="#2b2228" stroke-width="4" stroke-linejoin="round"/>
+<circle cx="200" cy="420" r="62" fill="#FFE1CC" stroke="#2b2228" stroke-width="4"/>
+<ellipse cx="139.24" cy="427.44" rx="8.06" ry="12.4" fill="#FFE1CC" stroke="#2b2228" stroke-width="3.5"/>
+<ellipse cx="260.76" cy="427.44" rx="8.06" ry="12.4" fill="#FFE1CC" stroke="#2b2228" stroke-width="3.5"/>
+<path d="M138.0 416.9 Q134.89999999999998 350.56 200 354.28 Q265.1 350.56 262.0 416.9 Q237.2 385.9 209.3 393.96 Q181.4 381.56 138.0 416.9 Z" fill="#2e2a2b" stroke="#2b2228" stroke-width="4" stroke-linejoin="round"/>
+<ellipse cx="181.68" cy="423.1" rx="5.5" ry="7.5" fill="#2b2228"/>
+<circle cx="183.68" cy="420.1" r="2" fill="#fff"/>
+<ellipse cx="226.32" cy="423.1" rx="5.5" ry="7.5" fill="#2b2228"/>
+<circle cx="228.32" cy="420.1" r="2" fill="#fff"/>
+<ellipse cx="165.9" cy="440.46" rx="9.92" ry="5.58" fill="#F7A9A0" opacity="0.8"/>
+<ellipse cx="234.1" cy="440.46" rx="9.92" ry="5.58" fill="#F7A9A0" opacity="0.8"/>
+<path d="M192 444.04 Q204 458.04 216 444.04" fill="none" stroke="#2b2228" stroke-width="4" stroke-linecap="round"/>
+<path d="M284.1 580.8 L284.1 508.3 Q284.1 479.3 313.1 479.3 L376.9 479.3 Q405.9 479.3 405.9 508.3 L405.9 580.8 Z" fill="#3B3536" stroke="#2b2228" stroke-width="4" stroke-linejoin="round"/>
+<circle cx="345" cy="370.84" r="20.88" fill="#3a2a24" stroke="#2b2228" stroke-width="4"/>
+<circle cx="345" cy="430" r="58" fill="#FFE1CC" stroke="#2b2228" stroke-width="4"/>
+<ellipse cx="288.16" cy="436.96" rx="7.54" ry="11.600000000000001" fill="#FFE1CC" stroke="#2b2228" stroke-width="3.5"/>
+<ellipse cx="401.84" cy="436.96" rx="7.54" ry="11.600000000000001" fill="#FFE1CC" stroke="#2b2228" stroke-width="3.5"/>
+<path d="M287.0 427.1 Q284.1 365.03999999999996 345 368.52 Q405.9 365.03999999999996 403.0 427.1 Q379.8 398.1 353.7 405.64 Q327.6 394.04 287.0 427.1 Z" fill="#3a2a24" stroke="#2b2228" stroke-width="4" stroke-linejoin="round"/>
+<path d="M315.12 435.9 Q324.12 424.9 333.12 435.9" fill="none" stroke="#2b2228" stroke-width="4" stroke-linecap="round"/>
+<path d="M356.88 435.9 Q365.88 424.9 374.88 435.9" fill="none" stroke="#2b2228" stroke-width="4" stroke-linecap="round"/>
+<ellipse cx="313.1" cy="449.14" rx="9.28" ry="5.22" fill="#F7A9A0" opacity="0.8"/>
+<ellipse cx="376.9" cy="449.14" rx="9.28" ry="5.22" fill="#F7A9A0" opacity="0.8"/>
+<path d="M333 452.36 Q345 466.36 357 452.36" fill="none" stroke="#2b2228" stroke-width="4" stroke-linecap="round"/>
+<path d="M427.5 585.0 L427.5 522.5 Q427.5 497.5 452.5 497.5 L507.5 497.5 Q532.5 497.5 532.5 522.5 L532.5 585.0 Z" fill="#3E6B4F" stroke="#2b2228" stroke-width="4" stroke-linejoin="round"/>
+<circle cx="480" cy="455" r="50" fill="#FFE1CC" stroke="#2b2228" stroke-width="4"/>
+<ellipse cx="431.0" cy="461.0" rx="6.5" ry="10.0" fill="#FFE1CC" stroke="#2b2228" stroke-width="3.5"/>
+<ellipse cx="529.0" cy="461.0" rx="6.5" ry="10.0" fill="#FFE1CC" stroke="#2b2228" stroke-width="3.5"/>
+<path d="M428.0 457.5 Q425.0 397.5 480 401.0 Q535.0 397.5 532.0 457.5 L521.0 444.0 Q480 439.0 439.0 444.0 Z" fill="#2e2a2b" stroke="#2b2228" stroke-width="4" stroke-linejoin="round"/>
+<path d="M453.0 460.5 Q462.0 449.5 471.0 460.5" fill="none" stroke="#2b2228" stroke-width="4" stroke-linecap="round"/>
+<path d="M489.0 460.5 Q498.0 449.5 507.0 460.5" fill="none" stroke="#2b2228" stroke-width="4" stroke-linecap="round"/>
+<ellipse cx="452.5" cy="471.5" rx="8.0" ry="4.5" fill="#F7A9A0" opacity="0.8"/>
+<ellipse cx="507.5" cy="471.5" rx="8.0" ry="4.5" fill="#F7A9A0" opacity="0.8"/>
+<path d="M466 472.0 Q480 496.0 494 472.0 Z" fill="#9b3b3b" stroke="#2b2228" stroke-width="3.5" stroke-linejoin="round"/>
+<path d="M561.7 589.6 L561.7 532.1 Q561.7 509.1 584.7 509.1 L635.3 509.1 Q658.3 509.1 658.3 532.1 L658.3 589.6 Z" fill="#9EA3A8" stroke="#2b2228" stroke-width="4" stroke-linejoin="round"/>
+<circle cx="610" cy="470" r="46" fill="#FFE1CC" stroke="#2b2228" stroke-width="4"/>
+<ellipse cx="564.92" cy="475.52" rx="5.98" ry="9.200000000000001" fill="#FFE1CC" stroke="#2b2228" stroke-width="3.5"/>
+<ellipse cx="655.08" cy="475.52" rx="5.98" ry="9.200000000000001" fill="#FFE1CC" stroke="#2b2228" stroke-width="3.5"/>
+<path d="M562.16 472.3 Q559.4 417.1 610 420.32 Q660.6 417.1 657.84 472.3 L647.72 459.88 Q610 455.28 572.28 459.88 Z" fill="#2e2a2b" stroke="#2b2228" stroke-width="4" stroke-linejoin="round"/>
+<path d="M584.44 475.3 Q593.44 464.3 602.44 475.3" fill="none" stroke="#2b2228" stroke-width="4" stroke-linecap="round"/>
+<path d="M617.56 475.3 Q626.56 464.3 635.56 475.3" fill="none" stroke="#2b2228" stroke-width="4" stroke-linecap="round"/>
+<ellipse cx="584.7" cy="485.18" rx="7.36" ry="4.14" fill="#F7A9A0" opacity="0.8"/>
+<ellipse cx="635.3" cy="485.18" rx="7.36" ry="4.14" fill="#F7A9A0" opacity="0.8"/>
+<path d="M598 487.32 Q610 501.32 622 487.32" fill="none" stroke="#2b2228" stroke-width="4" stroke-linecap="round"/>
+<rect x="70" y="560" width="660" height="40" rx="10" fill="#A66E43" stroke="#2b2228" stroke-width="5"/>
+<rect x="110" y="600" width="26" height="200" fill="#8A5A36" stroke="#2b2228" stroke-width="4"/>
+<rect x="664" y="600" width="26" height="200" fill="#8A5A36" stroke="#2b2228" stroke-width="4"/>
+<ellipse cx="190" cy="556" rx="58" ry="17" fill="#ffffff" stroke="#2b2228" stroke-width="4"/>
+<ellipse cx="190" cy="550" rx="38" ry="11" fill="#E96A4A" stroke="#2b2228" stroke-width="3"/>
+<ellipse cx="330" cy="556" rx="58" ry="17" fill="#ffffff" stroke="#2b2228" stroke-width="4"/>
+<ellipse cx="330" cy="550" rx="38" ry="11" fill="#F2C14E" stroke="#2b2228" stroke-width="3"/>
+<ellipse cx="470" cy="556" rx="58" ry="17" fill="#ffffff" stroke="#2b2228" stroke-width="4"/>
+<ellipse cx="470" cy="550" rx="38" ry="11" fill="#7FB069" stroke="#2b2228" stroke-width="3"/>
+<ellipse cx="610" cy="556" rx="58" ry="17" fill="#ffffff" stroke="#2b2228" stroke-width="4"/>
+<ellipse cx="610" cy="550" rx="38" ry="11" fill="#D9895B" stroke="#2b2228" stroke-width="3"/>
+<path d="M260 520 q6 -14 0 -28 q-6 -14 0 -28" fill="none" stroke="#B89A86" stroke-width="3" stroke-linecap="round" opacity="0.8"/>
+<path d="M400 520 q6 -14 0 -28 q-6 -14 0 -28" fill="none" stroke="#B89A86" stroke-width="3" stroke-linecap="round" opacity="0.8"/>
+<path d="M540 520 q6 -14 0 -28 q-6 -14 0 -28" fill="none" stroke="#B89A86" stroke-width="3" stroke-linecap="round" opacity="0.8"/>
+<path d="M470 366 L474 376 L484 380 L474 384 L470 394 L466 384 L456 380 L466 376 Z" fill="#FFD23F" stroke="#2b2228" stroke-width="2.5"/>
+<path d="M640 381 L644 391 L654 395 L644 399 L640 409 L636 399 L626 395 L636 391 Z" fill="#FFD23F" stroke="#2b2228" stroke-width="2.5"/>
+<g><rect x="44" y="44" width="481" height="54" rx="6" fill="#FFF3B0" stroke="#2b2228" stroke-width="4"/><text x="64" y="81" font-family="'Gowun Dodum','Noto Sans KR','Noto Sans CJK KR','Apple SD Gothic Neo','Malgun Gothic',sans-serif" font-size="26" fill="#2b2228">12월 1일 화요일 · 처음 와 본 오이지</text></g>
+<circle cx="195" cy="296" r="10" fill="#fff" stroke="#2b2228" stroke-width="4"/>
+<circle cx="175" cy="345" r="6" fill="#fff" stroke="#2b2228" stroke-width="4"/>
+<rect x="50" y="128" width="330" height="118" rx="59" fill="#fff" stroke="#2b2228" stroke-width="4"/>
+<text x="215" y="178" text-anchor="middle" font-family="'Gowun Dodum','Noto Sans KR','Noto Sans CJK KR','Apple SD Gothic Neo','Malgun Gothic',sans-serif" font-size="30" fill="#2b2228">가격 대비 이 맛이면…</text>
+<text x="215" y="217" text-anchor="middle" font-family="'Gowun Dodum','Noto Sans KR','Noto Sans CJK KR','Apple SD Gothic Neo','Malgun Gothic',sans-serif" font-size="30" fill="#2b2228">재방문 확정!</text>
+<rect x="470" y="125" width="230" height="70" rx="28" fill="#fff" stroke="#2b2228" stroke-width="4"/>
+<path d="M567.0 193 L545 395 L603.0 193" fill="#fff" stroke="#2b2228" stroke-width="4" stroke-linejoin="round"/>
+<rect x="565.0" y="184" width="40.0" height="8" fill="#fff"/>
+<text x="585" y="171" text-anchor="middle" font-family="'Gowun Dodum','Noto Sans KR','Noto Sans CJK KR','Apple SD Gothic Neo','Malgun Gothic',sans-serif" font-size="30" fill="#2b2228">맛있다~!</text>
+<rect x="20" y="712" width="760" height="68" fill="#2b2228"/>
+<text x="400" y="757" text-anchor="middle" font-family="'Gowun Dodum','Noto Sans KR','Noto Sans CJK KR','Apple SD Gothic Neo','Malgun Gothic',sans-serif" font-size="28" fill="#FFF3D6">새로운 맛집 도전, 오늘은 성공입니다</text>
+</g>
+<rect x="20" y="20" width="760" height="760" rx="26" fill="none" stroke="#2b2228" stroke-width="7"/>
+</svg>
